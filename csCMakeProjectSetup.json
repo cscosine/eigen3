@@ -1,6 +1,6 @@
 {
     "version": 10,
-    "include": ["${sourceParentDir}/../csCMake/presets/csCMakeProjectSetup.json"],
+    "include": ["${sourceParentDir}/csCMake/presets/csCMakeProjectSetup.json"],
     "configurePresets": [
         {
             "name": "cscmake-project-setup",
@@ -9,7 +9,7 @@
             "inherits": "cscmake-common-project-setup",
             "environment": {
                 "CSCMAKE_WORKSPACE_ROOT": "${sourceParentDir}/..",
-                "CSCMAKE_ROOT": "$env{CSCMAKE_WORKSPACE_ROOT}/csCMake",
+                "CSCMAKE_ROOT": "${sourceParentDir}/csCMake",
                 "CSCMAKE_BUILD_SUB_DIR": "$env{CSCMAKE_CSV1_SUB_DIR}"
             },
             "cacheVariables": {
